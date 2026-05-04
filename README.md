@@ -62,7 +62,10 @@ This project was created to:
 ## 🙋‍♂️ Author
 
 **Shorya**  
-- GitHub: (add your profile link here)
+- GitHub:
+```bash
+https://github.com/realshorya
+```
 
 ---
 
