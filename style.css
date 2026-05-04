@@ -1,0 +1,359 @@
+html,body{
+    overflow:hidden;
+    height:100%;
+    margin:0;
+}
+*{
+    font-family: "Montserrat", sans-serif;
+}
+.main{
+    background-color:black;
+    display:flex;
+    width:100%;
+}
+.nav-bar{
+    background-color:black;
+    width:22.3rem;
+    margin:0.6rem;
+}
+.nav-content{
+    background-color:#121212;
+    border-radius:1rem;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    height:6.9rem;
+    padding:0.5rem 0.75rem;
+}
+.nav-options{
+    line-height:2.5rem;
+    padding:0.5rem 0.75rem;
+    opacity:0.7;
+}
+.nav-options i{
+    font-size:1.5rem;
+    color:white;
+}
+.nav-options a{
+    font-size:1rem;
+}
+.nav-options:hover{
+    opacity:1;
+}
+a{
+    color:white;
+    font-size:1rem;
+    text-decoration:none;
+    padding-left:1rem;
+}
+.library{
+    background-color:#121212;
+    border-radius:1rem;
+    height:40rem;
+    padding:0.5rem 0.75rem;
+    margin-top:0.75rem;
+}
+.options{
+    display:flex;
+    justify-content:space-between;
+    width:100%;
+    height:3rem;
+    padding-top:0.5rem;
+}
+.options img{
+    height:1.5rem;
+    width:1.5rem;
+    padding-left:1rem;
+}
+.lib-options{
+    opacity:0.7;
+}
+.icons{
+    display:flex;
+    justify-content:center;
+}
+.icons i{
+    color:white;
+    font-size:1.2rem;
+    margin-right:1rem;
+    padding-top:0.5rem;
+    opacity:0.7;
+}
+.lib-options:hover{
+    opacity:1;
+}
+.icons i:hover{
+    opacity:1;
+}
+.box{
+    background-color:#232323;
+    color:white;
+    border-radius:0.5rem;
+    height:6.1rem;
+    width:18.4rem;
+    padding:1rem 1.25rem;
+    margin-top:1rem;
+}
+.box-p1{
+    margin:0;
+    font-size:1rem;
+    font-weight:700;
+}
+.box-p2{
+    margin-top:6px;
+    margin-bottom:20px;
+    font-size:0.8rem;
+    opacity:0.9;
+}
+.badge{
+    appearance:none;
+    border-radius:15px;
+    padding:0.25rem 1rem;
+    font-size:0.9rem;
+    font-weight:550;
+}
+.install-badge{
+    background-color:black;
+    color:white;
+    padding-left:0.5rem;
+}
+.main-content{
+    background-color:#121212;
+    height:100vh;
+    width:100%;
+    overflow-y:scroll;
+    scrollbar-width:none;
+}
+.sticky-nav{
+    position:sticky;
+    background-color:#121212;
+    top:0;
+    height:3rem;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:10;
+}
+.left-icons{
+    display:flex;
+}
+.left-icons img{
+    margin-left:0.2rem;
+}
+.right-icons{
+    margin-right:1.3rem;
+}
+.right-icons button{
+    margin-right:0.5rem;
+}
+.black-button{
+    background-color:black;
+    color:white;
+}
+.nav-icon img{
+    height:1.5rem;
+    width:1.5rem;
+    padding-left:1rem;
+}
+.content{
+    margin-left:1.7rem;
+}
+.content h2{
+    color:white;
+}
+.cards{
+    /*height:15rem;
+    width:100vh;*/
+    display:flex;
+    flex-wrap:wrap;
+}
+.card{
+    background-color:rgba(64, 64, 64, 0.4);
+    height:15rem;
+    width:11rem;
+    border-radius:6px;
+    margin-right:1rem;
+    margin-bottom:1rem;
+}
+.card img{
+    border-radius:3px;
+    margin:1rem;
+    height:8rem;
+    width:9rem;
+}
+.card-title{
+    font-weight:650;
+    color:white;
+    margin-top:-0.7rem;
+    margin-bottom:0.5rem;
+    padding-left:0.8rem;
+}
+.card-info{
+    color:white;
+    padding-left:0.8rem;
+    margin-top:-0.2rem;
+    font-size:0.7rem;
+}
+.music-player{
+    background-color:black;
+    position:fixed;
+    bottom:0px;
+    width:100%;
+    height:4.5rem;
+    display:flex;
+    
+}
+.album{
+    width:25%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    justify-content:flex-start;
+    color:white;
+    margin-left:-4rem;
+}
+.mr{
+    margin-right:0.9rem;
+}
+.album-photo{
+    height:3.5rem;
+    width:3.5rem;
+    border-radius:5px;
+
+}
+.album-info{
+    justify-content:space-between;
+}
+.song-name{
+    font-size:1rem;
+    font-weight:550;
+
+}
+.song-author{
+    font-size:0.8rem;
+    font-weight:350;
+
+}
+.player{
+    width:50%;
+    display:flex;
+    align-items:center;
+    flex-direction:column;
+    justify-content:center;
+}
+.player-control{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.player-control-icons{
+    height:1rem;
+    margin:0 1rem;
+    opacity:0.6;
+}
+.player-control-icons:hover{
+    opacity:1;
+}
+.player-bar{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.progress-bar{
+    width:21rem;
+    appearance:none;
+    background-color:transparent;
+    cursor:pointer;
+}
+.progress-bar::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 0.2rem;
+}
+.progress-bar::-webkit-slider-thumb{
+    appearance:none;
+    height:16px;
+    width:16px;
+    background-color:#1bd760;
+    border-radius:50%;
+    margin-top:-6px;
+}
+.cur-time{
+    color:white;
+}
+.tot-time{
+    color:white;
+}
+.controls{
+    width:25%;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    margin-right:1rem;
+    color:white;
+}
+.control-icons{
+    display:flex;
+}
+.player-controls{
+    display:flex;
+}
+.p-icon{
+    opacity:0.6;
+}
+.p-icon:hover{
+    opacity:1;
+}
+.volume-bar{
+    width:8rem;
+    appearance:none;
+    background-color:transparent;
+    cursor:pointer;
+}
+.volume-bar::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 0.2rem;
+    margin-top:-13px;
+}
+.volume-bar::-webkit-slider-thumb{
+    appearance:none;
+    height:16px;
+    width:16px;
+    background-color:#1bd760;
+    border-radius:50%;
+    margin-top:-6px;
+}
+.footer{
+    height:300px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.line{
+    width:90%;
+    height:50%;
+    border-top:2px solid white;
+    opacity:0.6;
+}
+
+@media (max-width: 1000px){
+    .hide-explore{
+        display:none;
+    }
+}
+
+@media (max-width: 750px){
+    .hide-install{
+        display:none;
+    }
+}
+@media (max-width: 1070px){
+    .hide-bar-info{
+        display:none;
+    }
+    .player{
+        width:100%;
+    }
+}
